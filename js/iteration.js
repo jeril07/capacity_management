@@ -1,8 +1,8 @@
 // Define your Power Automate URLs for Iteration operations
-const ITERATION_CREATE_URL = "https://prod-94.westeurope.logic.azure.com:443/workflows/24e5973465674a0b9df26c28e86e5329/triggers/manual/paths/invoke?api-version=2016-06-01&sp=%2Ftriggers%2Fmanual%2Frun&sv=1.0&sig=olTlCF584z-qAx1YJwbrcKiTji4Azg42safYUe68_Ho";
-const ITERATION_FETCH_URL = "https://prod-156.westeurope.logic.azure.com:443/workflows/cee8d6a7bc6f46b7b8f0c0bc310df9df/triggers/manual/paths/invoke?api-version=2016-06-01&sp=%2Ftriggers%2Fmanual%2Frun&sv=1.0&sig=kMCpayx-vFyKDnbG5uKPU52TmrvqFJ5tYDffbqpOVl4";
-const ITERATION_UPDATE_URL = "https://prod-173.westeurope.logic.azure.com:443/workflows/a3f97970cd42415bab1aac727c9351bd/triggers/manual/paths/invoke?api-version=2016-06-01&sp=%2Ftriggers%2Fmanual%2Frun&sv=1.0&sig=Czzp4HF793GIQSzPsmpVaM-sUc0CVqRQnTksW57TMGo";
-const ITERATION_DELETE_URL = "https://prod-186.westeurope.logic.azure.com:443/workflows/1a0184f07f1542c9978c00de56956cb0/triggers/manual/paths/invoke?api-version=2016-06-01&sp=%2Ftriggers%2Fmanual%2Frun&sv=1.0&sig=2ftYhgeQxWGDjep1SBioZhtVXlTEgj2B7nOaD7cG6M4";
+const ITERATION_CREATE_URL = "https://default79dc228fc8f240168bf0b990b6c72e.98.environment.api.powerplatform.com:443/powerautomate/automations/direct/workflows/24e5973465674a0b9df26c28e86e5329/triggers/manual/paths/invoke?api-version=1&sp=%2Ftriggers%2Fmanual%2Frun&sv=1.0&sig=DDBVm8EjDnDpPPj1A9-LgHv55W6EGTOiiHW_MMgvVCg";
+const ITERATION_FETCH_URL = "https://default79dc228fc8f240168bf0b990b6c72e.98.environment.api.powerplatform.com:443/powerautomate/automations/direct/workflows/cee8d6a7bc6f46b7b8f0c0bc310df9df/triggers/manual/paths/invoke?api-version=1&sp=%2Ftriggers%2Fmanual%2Frun&sv=1.0&sig=IbM2YObx7eIpbaQ4Me0pE-oz1an5dj5hk2zilBTggwo";
+const ITERATION_UPDATE_URL = "https://default79dc228fc8f240168bf0b990b6c72e.98.environment.api.powerplatform.com:443/powerautomate/automations/direct/workflows/a3f97970cd42415bab1aac727c9351bd/triggers/manual/paths/invoke?api-version=1&sp=%2Ftriggers%2Fmanual%2Frun&sv=1.0&sig=VVMPV9qKcAPbSvNRNaFNsLgxASmWjufgq15aJYA9dkg";
+const ITERATION_DELETE_URL = "https://default79dc228fc8f240168bf0b990b6c72e.98.environment.api.powerplatform.com:443/powerautomate/automations/direct/workflows/1a0184f07f1542c9978c00de56956cb0/triggers/manual/paths/invoke?api-version=1&sp=%2Ftriggers%2Fmanual%2Frun&sv=1.0&sig=PYlCED-Ih_DxpJesTCz0zPXaAPP5WGOuZCj7SXzIqg0";
 
 let selectedIterationId = null;
 let allIterationData = []; // Store all fetched iteration data
