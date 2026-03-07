@@ -1,8 +1,8 @@
 // Define your Power Automate URLs
-const POWER_AUTOMATE_URL = "https://prod-205.westeurope.logic.azure.com/workflows/30481fb506ec487aa430d0d12da9ec5a/triggers/manual/paths/invoke?api-version=2016-06-01&sp=%2Ftriggers%2Fmanual%2Frun&sv=1.0&sig=NZmryqrnvEYl6CFFOd_La3w1bZDVygUEKJfjn0IgNtk";
+const POWER_AUTOMATE_URL = "https://default79dc228fc8f240168bf0b990b6c72e.98.environment.api.powerplatform.com:443/powerautomate/automations/direct/workflows/30481fb506ec487aa430d0d12da9ec5a/triggers/manual/paths/invoke?api-version=1&sp=%2Ftriggers%2Fmanual%2Frun&sv=1.0&sig=_CNSfXVY6AiwCri_SnrciF7W352pXOOdud0PWZt5oV4";
 const FETCH_DATA_URL = "https://default79dc228fc8f240168bf0b990b6c72e.98.environment.api.powerplatform.com:443/powerautomate/automations/direct/workflows/982f24c1d289461a90fd9d05f78a5619/triggers/manual/paths/invoke?api-version=1&sp=%2Ftriggers%2Fmanual%2Frun&sv=1.0&sig=awATBM7Vbw-if3fYJX153yY5gD13Ioq11gl0T_-sDl4";
-const UPDATE_URL = "https://prod-230.westeurope.logic.azure.com:443/workflows/e9c54b29f4d448289c469fdc0c07c2b1/triggers/manual/paths/invoke?api-version=2016-06-01&sp=%2Ftriggers%2Fmanual%2Frun&sv=1.0&sig=VbFT4R-DtR1uFe83Rdh8XDLMKXzcabM6xVYq8a5lbv0";
-const DELETE_URL = "https://prod-30.westeurope.logic.azure.com:443/workflows/5c239210089346ffb0f60d3b3d485f3f/triggers/manual/paths/invoke?api-version=2016-06-01&sp=%2Ftriggers%2Fmanual%2Frun&sv=1.0&sig=meaAZZM428WFVe1IPbPZbPi3mf2_rjOBrRtlGZuBPxI";
+const UPDATE_URL = "https://default79dc228fc8f240168bf0b990b6c72e.98.environment.api.powerplatform.com:443/powerautomate/automations/direct/workflows/e9c54b29f4d448289c469fdc0c07c2b1/triggers/manual/paths/invoke?api-version=1&sp=%2Ftriggers%2Fmanual%2Frun&sv=1.0&sig=ibhWoqVuXFwe_UtYrhE5aP91LbWudiOAAbAuffLsc5o";
+const DELETE_URL = "https://default79dc228fc8f240168bf0b990b6c72e.98.environment.api.powerplatform.com:443/powerautomate/automations/direct/workflows/5c239210089346ffb0f60d3b3d485f3f/triggers/manual/paths/invoke?api-version=1&sp=%2Ftriggers%2Fmanual%2Frun&sv=1.0&sig=yS2WOEJHP6IwonnS-YmU-Knjvl2IiKi3SBCyce7p3C8";
  
 let selectedHolidayId = null;
 let allHolidayData = []; // Store all fetched data
