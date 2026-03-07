@@ -87,20 +87,20 @@ function testPowerAutomateConnection() {
     // Power Automate Flow URLs
     const POWER_AUTOMATE_URLS = {
         // Leave Entry Operations
-        createLeave: "https://prod-214.westeurope.logic.azure.com:443/workflows/2fce4f7d94794474a43ea76418095671/triggers/manual/paths/invoke?api-version=2016-06-01&sp=%2Ftriggers%2Fmanual%2Frun&sv=1.0&sig=E-BS8dQc_fEGRGklAMFprCF-OljmyaHA_DLEzDozSno",
-        updateLeave: "https://prod-34.westeurope.logic.azure.com:443/workflows/8aeb41acacee49a582b44f08b98e4d73/triggers/manual/paths/invoke?api-version=2016-06-01&sp=%2Ftriggers%2Fmanual%2Frun&sv=1.0&sig=6GBhWC5JxgFGUtFrf4ukadIC7GrlRBuQpKDHdsuC5xw",
-        deleteLeave: "https://prod-195.westeurope.logic.azure.com:443/workflows/b9b3c40f0b4b4662813278cd0ed64657/triggers/manual/paths/invoke?api-version=2016-06-01&sp=%2Ftriggers%2Fmanual%2Frun&sv=1.0&sig=V_UIjkhyIjSavYouVcqMxgQaRc299HR3T-Ks6SH_63Q",
-        fetchLeaves: "https://prod-162.westeurope.logic.azure.com:443/workflows/97b4d28bf85841b7bcfeb866c295a419/triggers/manual/paths/invoke?api-version=2016-06-01&sp=%2Ftriggers%2Fmanual%2Frun&sv=1.0&sig=Em7-C2EuMr4CGXBCVxBKKHS28rmzTQ5HpRshDoNbZrk",
+        createLeave: "https://default79dc228fc8f240168bf0b990b6c72e.98.environment.api.powerplatform.com:443/powerautomate/automations/direct/workflows/2fce4f7d94794474a43ea76418095671/triggers/manual/paths/invoke?api-version=1&sp=%2Ftriggers%2Fmanual%2Frun&sv=1.0&sig=9YP_WMt4OViLSzSvjAmDGiHk9IBG49ith5mIRUS3UrM",
+        updateLeave: "https://default79dc228fc8f240168bf0b990b6c72e.98.environment.api.powerplatform.com:443/powerautomate/automations/direct/workflows/8aeb41acacee49a582b44f08b98e4d73/triggers/manual/paths/invoke?api-version=1&sp=%2Ftriggers%2Fmanual%2Frun&sv=1.0&sig=YpTwHf7VUVpVUfyFTnfxUqgBkXum3kuI8Io-qylBZmI",
+        deleteLeave: "https://default79dc228fc8f240168bf0b990b6c72e.98.environment.api.powerplatform.com:443/powerautomate/automations/direct/workflows/b9b3c40f0b4b4662813278cd0ed64657/triggers/manual/paths/invoke?api-version=1&sp=%2Ftriggers%2Fmanual%2Frun&sv=1.0&sig=JCsKSz4i0S-MMsb7ytggGfD2x720GrF5Uy8J1m_FI_o",
+        fetchLeaves: "https://default79dc228fc8f240168bf0b990b6c72e.98.environment.api.powerplatform.com:443/powerautomate/automations/direct/workflows/97b4d28bf85841b7bcfeb866c295a419/triggers/manual/paths/invoke?api-version=1&sp=%2Ftriggers%2Fmanual%2Frun&sv=1.0&sig=InBmrvdOO-HmiCSdQGXF1_jfzfWb48SWuY_O865RkHA",
         
         // Capacity Table Operations
-        createCapacity: "https://prod-81.westeurope.logic.azure.com:443/workflows/0f06ca31e48545b7adae5fce39cfb5f5/triggers/manual/paths/invoke?api-version=2016-06-01&sp=%2Ftriggers%2Fmanual%2Frun&sv=1.0&sig=HQNS0ba85U0wL6Wo6x3mblDfyM9aSFO0F2wHFa1sz6s",
-        updateCapacity: "https://prod-138.westeurope.logic.azure.com:443/workflows/94f4744f1f0b4a3a8bbc423e65425a20/triggers/manual/paths/invoke?api-version=2016-06-01&sp=%2Ftriggers%2Fmanual%2Frun&sv=1.0&sig=IOAEb7rQVj6x_p_I0KhkYEPXlTXi0rAr1OnajoXjbUA",
-        fetchCapacity: "https://prod-168.westeurope.logic.azure.com:443/workflows/09a26ca8c24f4b69a5e3a9ed92d9b962/triggers/manual/paths/invoke?api-version=2016-06-01&sp=%2Ftriggers%2Fmanual%2Frun&sv=1.0&sig=qnPvrvrxb178qVI5b8icUdChnyMOMTqZrGIGkGQgKGs",
-        deleteCapacity:"https://prod-248.westeurope.logic.azure.com:443/workflows/0381a7dac2cb49fbbffa19a5bed7736d/triggers/manual/paths/invoke?api-version=2016-06-01&sp=%2Ftriggers%2Fmanual%2Frun&sv=1.0&sig=7jb1jdhdoswxzIav6-82xEd5ym5nzHxMmy8pGLqeKuQ",
+        createCapacity: "https://default79dc228fc8f240168bf0b990b6c72e.98.environment.api.powerplatform.com:443/powerautomate/automations/direct/workflows/0f06ca31e48545b7adae5fce39cfb5f5/triggers/manual/paths/invoke?api-version=1&sp=%2Ftriggers%2Fmanual%2Frun&sv=1.0&sig=nT-1k7QSOHcjmcRXuTImxj5W7FKpyF753h7mCreLkm4",
+        updateCapacity: "https://default79dc228fc8f240168bf0b990b6c72e.98.environment.api.powerplatform.com:443/powerautomate/automations/direct/workflows/94f4744f1f0b4a3a8bbc423e65425a20/triggers/manual/paths/invoke?api-version=1&sp=%2Ftriggers%2Fmanual%2Frun&sv=1.0&sig=QjT3lcctYAaQcFe-OuRjLECGH1KbWE9Wx2hNJEZ41PY",
+        fetchCapacity: "https://default79dc228fc8f240168bf0b990b6c72e.98.environment.api.powerplatform.com:443/powerautomate/automations/direct/workflows/09a26ca8c24f4b69a5e3a9ed92d9b962/triggers/manual/paths/invoke?api-version=1&sp=%2Ftriggers%2Fmanual%2Frun&sv=1.0&sig=Rklk7vqJfA14E5_l8QOA_7Gd6nEtKSw0x5SNq4TxpiM",
+        deleteCapacity:"https://default79dc228fc8f240168bf0b990b6c72e.98.environment.api.powerplatform.com:443/powerautomate/automations/direct/workflows/0381a7dac2cb49fbbffa19a5bed7736d/triggers/manual/paths/invoke?api-version=1&sp=%2Ftriggers%2Fmanual%2Frun&sv=1.0&sig=0CeWnsxumBOah47Yxayw-Igx8uEobKGuGaM5wTLfkIU",
         
         // Data Fetching URLs (provided)
-        fetchHolidays: "https://prod-184.westeurope.logic.azure.com:443/workflows/982f24c1d289461a90fd9d05f78a5619/triggers/manual/paths/invoke?api-version=2016-06-01&sp=%2Ftriggers%2Fmanual%2Frun&sv=1.0&sig=cooGgwTpXxPxJcfdM6CwyQK_naLmq-zIR-VWVlAMwJ4",
-        fetchIterations: "https://prod-156.westeurope.logic.azure.com:443/workflows/cee8d6a7bc6f46b7b8f0c0bc310df9df/triggers/manual/paths/invoke?api-version=2016-06-01&sp=%2Ftriggers%2Fmanual%2Frun&sv=1.0&sig=kMCpayx-vFyKDnbG5uKPU52TmrvqFJ5tYDffbqpOVl4"
+        fetchHolidays: "https://default79dc228fc8f240168bf0b990b6c72e.98.environment.api.powerplatform.com:443/powerautomate/automations/direct/workflows/982f24c1d289461a90fd9d05f78a5619/triggers/manual/paths/invoke?api-version=1&sp=%2Ftriggers%2Fmanual%2Frun&sv=1.0&sig=awATBM7Vbw-if3fYJX153yY5gD13Ioq11gl0T_-sDl4",
+        fetchIterations: "https://default79dc228fc8f240168bf0b990b6c72e.98.environment.api.powerplatform.com:443/powerautomate/automations/direct/workflows/cee8d6a7bc6f46b7b8f0c0bc310df9df/triggers/manual/paths/invoke?api-version=1&sp=%2Ftriggers%2Fmanual%2Frun&sv=1.0&sig=IbM2YObx7eIpbaQ4Me0pE-oz1an5dj5hk2zilBTggwo"
     };
 
     // Initialize leave form and table when DOM is loaded
